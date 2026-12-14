@@ -1,4 +1,4 @@
-# Acoustic Ship Classification System
+# Ocean Audio Classifier
 
 A modular Python & Flask web application that classifies ship types (`Tanker`, `Passengership`, `Others`) from underwater/engine `.wav` audio recordings or 13 MFCC acoustic feature vectors.
 
