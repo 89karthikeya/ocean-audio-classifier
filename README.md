@@ -32,6 +32,12 @@ python app.py
 ```
 Open `http://127.0.0.1:5000/predict` in your browser.
 
+## Run with Docker
+```bash
+docker build -t ocean-audio-classifier .
+docker run -p 5000:5000 ocean-audio-classifier
+```
+
 ## API Usage
 ### Health Check
 `GET /health` → `{"status": "ok", "model_ready": true}`
