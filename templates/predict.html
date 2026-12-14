@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+{% block content %}
+  <h2>🔍 Predict Ship Type</h2>
+
+  {% if error %}
+    <p class="error">❌ {{ error }}</p>
+  {% endif %}
+
+  <form method="POST" enctype="multipart/form-data">
+    <label>Upload WAV file:</label>
+    <input type="file" name="wav_file"><br><br>
+
+    <label>Or enter 13 MFCC values (comma-separated):</label><br>
+    <textarea name="mfcc_values" rows="2" cols="60" placeholder="12.3, -5.6, ..."></textarea><br><br>
+
+    <button type="submit">Predict</button>
+  </form>
+
+  {% if prediction %}
+    <h3>🎯 Prediction: <span class="result">{{ prediction }}</span></h3>
+    <h4>📊 Confidence Scores:</h4>
+    <ul>
+      {% for cls, prob in confidence.items() %}
+        <li>{{ cls }}: {{ prob }}%</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endblock %}
+

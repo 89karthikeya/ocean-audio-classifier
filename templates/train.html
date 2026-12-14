@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+{% block content %}
+  <h2>🛠️ Train Model with New Data</h2>
+
+  {% if error %}
+    <p class="error">❌ {{ error }}</p>
+  {% endif %}
+  {% if message %}
+    <p class="success">✅ {{ message }}</p>
+  {% endif %}
+
+  <form method="POST" enctype="multipart/form-data">
+    <label>Ship Label:</label>
+<select name="label" required>
+  <option value="">--Select Ship Type--</option>
+  <option value="Tanker">Tanker</option>
+  <option value="Passengership">Passengership</option>
+  <option value="Others">Others</option>
+</select><br><br>
+
+    <label>Upload WAV file:</label>
+    <input type="file" name="wav_file"><br><br>
+
+    <label>Or enter 13 MFCC values (comma-separated):</label><br>
+    <textarea name="mfcc_values" rows="2" cols="60" placeholder="12.3, -5.6, ..."></textarea><br><br>
+
+    <button type="submit">Train</button>
+  </form>
+{% endblock %}

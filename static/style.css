@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background-color: #f7f7f7;
+  color: #333;
+}
+header {
+  background-color: #003366;
+  color: white;
+  padding: 20px;
+}
+nav a {
+  margin-right: 15px;
+  color: white;
+  text-decoration: none;
+}
+main {
+  margin-top: 20px;
+}
+textarea {
+  width: 100%;
+}
+.error {
+  color: red;
+}
+.success {
+  color: green;
+}
+.result {
+  color: blue;
+  font-weight: bold;
+}
+button {
+  padding: 8px 16px;
+  background-color: #007acc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
